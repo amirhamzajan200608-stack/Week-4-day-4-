@@ -102,3 +102,29 @@ h1 {
   background-color: #1b2231;
   color: #fff;
 }
+.menu{
+    margin-top: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.div6{
+    align-items: center;
+    display: flex;
+}
+.div6 a{
+    text-decoration: none;
+    padding: 10px;
+    color: #48536b;    
+}
+.div6 button{
+    align-items: center;
+    font-size: 15px;
+    display: flex;
+    gap: 10px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    padding: 6px;
+    background-color: #FFFFFF;
+}
