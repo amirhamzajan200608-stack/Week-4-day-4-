@@ -253,3 +253,35 @@ h1 {
 .div20 img{
     margin-top: 120px;
 }
+.div22{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    margin-top: 100px;
+}
+.div23{
+    width: 400px;
+    height: 400px;
+    background-color: #FFF2CB;
+    border-radius: 20px;
+    text-align: center;
+}
+.div23 h1{
+    padding-top: 20px;
+}
+.div23 img{
+    margin-top: 30px;
+}
+.div24{
+    width: 400px;
+    height: 400px;
+    background-color: #E6E6FC;
+    border-radius: 20px;
+    text-align: center;
+}
+.div24 h1{
+    padding-top: 20px;
+}
+.div24 img{
+    margin-top: 45px;
+}
