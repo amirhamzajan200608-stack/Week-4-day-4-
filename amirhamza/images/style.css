@@ -139,3 +139,19 @@ h1 {
     text-decoration: none;
     color: #7F7E83;
 }
+.div10{
+    display: flex;
+    gap: 100px;
+    flex-direction: row-reverse;
+    justify-content: center;
+    margin-top: 100px;
+    align-items: center;
+    font-family: IBM Plex Sans;
+}
+.div10 h1{
+    font-size: 30px;
+}
+.div10 p{
+    margin-top: 20px;
+    color: #3F3E42;
+}
