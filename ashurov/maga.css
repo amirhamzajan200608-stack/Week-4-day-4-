@@ -42,3 +42,19 @@
     border-bottom: 1px solid #E5E5F4;
     padding-bottom: 20px;
 }
+
+
+.s2 p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #7F7E83;
+}
+
+.s2 article{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    border-bottom: 1px solid #E5E5F4;
+    padding-bottom: 20px;
+}
