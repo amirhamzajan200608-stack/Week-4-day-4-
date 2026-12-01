@@ -295,3 +295,19 @@ h1 {
     justify-content: center;
     align-items: center;
 }
+.div26{
+    margin-top: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+}
+.div26 button{
+    border: none;
+    padding: 10px;
+    background-color: #FFFFFF;
+    color: #57B18A;
+    border-radius: 5px;
+}
+.div26 p{
+    padding: 10px;
+}
