@@ -204,3 +204,35 @@ h1 {
     display: flex;
     justify-content: space-between;
 }
+.div16{
+    margin-top: 100px;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+.div17{
+    width: 400px;
+    height: 400px;
+    background-color: #E6E6FC;
+    border-radius: 20px;
+    text-align: center;
+}
+.div17 h1{
+    padding-top: 20px;
+}
+.div17 img{
+    margin-top: 30px;
+}
+.div18{
+    width: 400px;
+    height: 400px;
+    background-color: #FFE3D8;
+    border-radius: 20px;
+    text-align: center;
+}
+.div18 h1{
+    padding-top: 20px;
+}
+.div18 img{
+    margin-top: 30px;
+}
