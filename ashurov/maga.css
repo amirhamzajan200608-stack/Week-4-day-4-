@@ -213,6 +213,14 @@
     margin-top: 30px;
 }
 
+.tel{
+    border-bottom-right-radius: 20px;
+}
+
+.money{
+    border-bottom-left-radius: 20px;
+}
+
 .as5{
     width: 1300px;
     background-color: #FFF2CB;
@@ -233,4 +241,18 @@
     display: flex;
     justify-content: center;
     margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+.aa{
+    background-color: #E6E6FC;
+}
+
+.aaa{
+    background-color: #FFE3D8;
+}
+
+.s6{
+    margin-bottom: 30px;
 }
