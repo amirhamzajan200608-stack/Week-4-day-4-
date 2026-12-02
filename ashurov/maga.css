@@ -86,4 +86,47 @@
     align-items: center;
     gap: 50px;
     margin-top: 100px;
+    margin-bottom: 200px;
+}
+
+
+.s4 article p{
+    width: 470px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #3F3E42;
+    text-align: center;
+}
+
+.art1{
+    width: 550px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 30px;
+    border-radius: 20px;
+    background-color: #FFE3D8;
+}
+
+.art2{
+    width: 550px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 30px;
+    border-radius: 20px;
+    background-color: #DDEFE8;
+}
+
+.s4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
 }
