@@ -256,3 +256,35 @@
 .s6{
     margin-bottom: 30px;
 }
+
+
+
+
+.as7 p{
+    width: 580px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #3F3E42;
+}
+
+.as7 article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.as7{
+    width: 1300px;
+    display: flex;
+    justify-content: center;
+    background-color: #DDEFE8;
+    border-radius: 20px;
+    padding: 30px;
+    padding-bottom: 0px;
+}
+
+.s7{
+    display: flex;
+    justify-content: center;
+}
