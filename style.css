@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.div1 {
+    border-bottom: 1px solid rgb(229, 229, 229);
+}
+
+.div2 {
+    margin: 0 170px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.div3 {
+    display: grid;
+    justify-items: start;
+    align-items: center;
+}
+
+.div4 {
+    width: 160px;
+}
+
+.div5 {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    justify-content: end;
+    align-items: center;
+    gap: 30px;
+}
+
+.div6 {
+    padding: 10px 20px;
+    border: 1px solid rgb(76, 175, 130);
+    border-radius: 6px;
+    text-align: center;
+    color: rgb(76, 175, 130);
+}
+
+.div7 {
+    margin: 0 170px;
+    display: grid;
+    grid-template-columns: repeat(7, max-content);
+    justify-content: space-between;
+    padding: 15px 0;
+    color: rgb(102, 102, 102);
+}
+
+.div8 {
+    background: rgb(255, 255, 255);
+}
+
+.div9 {
+    margin: 0 170px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+}
+
+.div10 {
+    display: grid;
+    gap: 20px;
+    align-self: center;
+}
+
+.dv1 {
+    display: grid;
+    justify-items: end;
+}
+
+.dv2 {
+    background: rgb(248, 247, 253);
+    padding: 60px 0;
+}
+
+.dv3 {
+    margin: 0 170px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.dv4 {
+    background: rgb(255, 227, 218);
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.dv5 {
+    display: grid;
+    justify-items: start;
+    align-items: end;
+}
+
+.dv6 {
+    background: rgb(223, 240, 232);
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.dv7 {
+    background: rgb(253, 239, 201);
+    grid-column: span 2;
+    display: grid;
+    gap: 20px;
+    padding: 30px 30px 0;
+    border-radius: 16px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.dv8 {
+    margin: 0 -30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.dv9 {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    background: rgb(255, 255, 255);
+    border-radius: 12px;
+    text-align: left;
+}
+
+.dv10 {
+    padding: 8px 10px;
+    border: 1px solid rgb(229, 229, 229);
+    border-radius: 8px;
+}
+
+.di1 {
+    padding: 10px;
+    background: rgb(76, 175, 130);
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.di2 {
+    padding: 10px;
+    border: 1px solid rgb(229, 229, 229);
+    color: rgb(76, 175, 130);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.di3 {
+    background: rgb(229, 228, 250);
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.di4 {
+    background: rgb(255, 227, 218);
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.di5 {
+    background: #dff0e8;
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 30px 30px 0 30px;
+    border-radius: 16px;
+    text-align: left;
+}
+
+.di6 {
+    background: rgb(253, 239, 201);
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.di7 {
+    background: rgb(229, 228, 250);
+    display: grid;
+    gap: 20px;
+    padding: 30px 30px 0 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.di8 {
+    background: rgb(223, 240, 232);
+    padding: 50px;
+}
+
+.di9 {
+    margin: 0 170px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.di10 {
+    display: grid;
+    gap: 15px;
+}
+
+.d1 {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background: rgb(255, 255, 255);
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+.d2 {
+    padding: 50px 0 30px;
+}
+
+.d3 {
+    margin: 0 170px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
+    gap: 30px;
+}
+
+.d4 {
+    display: grid;
+    gap: 20px;
+    align-content: start;
+}
+
+.d5 {
+    margin: 40px 170px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+    padding: 20px;
+    border-top: 1px solid rgb(229, 229, 229);
+    color: rgb(136, 136, 136);
+}
