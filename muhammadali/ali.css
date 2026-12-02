@@ -1,7 +1,6 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 .div1 {
@@ -9,17 +8,17 @@
 }
 
 .div2 {
-    margin: 0 170px;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: center;
+    margin: 0 170px;
     padding: 10px 0;
+    align-items: center;
 }
 
 .div3 {
     display: grid;
-    justify-items: start;
     align-items: center;
+    justify-items: start;
 }
 
 .div4 {
@@ -28,27 +27,27 @@
 
 .div5 {
     display: grid;
-    grid-template-columns: max-content max-content;
     justify-content: end;
-    align-items: center;
+    grid-template-columns: max-content max-content;
     gap: 30px;
+    align-items: center;
 }
 
 .div6 {
-    padding: 10px 20px;
     border: 1px solid rgb(76, 175, 130);
-    border-radius: 6px;
+    padding: 10px 20px;
     text-align: center;
+    border-radius: 6px;
     color: rgb(76, 175, 130);
 }
 
 .div7 {
-    margin: 0 170px;
     display: grid;
-    grid-template-columns: repeat(7, max-content);
+    margin: 0 170px;
     justify-content: space-between;
-    padding: 15px 0;
+    grid-template-columns: repeat(7, max-content);
     color: rgb(102, 102, 102);
+    padding: 15px 0;
 }
 
 .div8 {
@@ -56,16 +55,16 @@
 }
 
 .div9 {
-    margin: 0 170px;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    margin: 0 170px;
     align-items: end;
+    grid-template-columns: 1fr 1fr;
 }
 
 .div10 {
     display: grid;
-    gap: 20px;
     align-self: center;
+    gap: 20px;
 }
 
 .dv1 {
@@ -74,24 +73,24 @@
 }
 
 .dv2 {
-    background: rgb(248, 247, 253);
     padding: 60px 0;
+    background: rgb(248, 247, 253);
 }
 
 .dv3 {
-    margin: 0 170px;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    margin: 0 170px;
     gap: 16px;
+    grid-template-columns: 1fr 1fr;
 }
 
 .dv4 {
-    background: rgb(255, 227, 218);
     display: grid;
-    gap: 20px;
-    padding: 30px;
+    background: rgb(255, 227, 218);
     border-radius: 16px;
+    gap: 20px;
     text-align: center;
+    padding: 30px;
 }
 
 .dv5 {
@@ -101,67 +100,67 @@
 }
 
 .dv6 {
-    background: rgb(223, 240, 232);
     display: grid;
-    gap: 20px;
+    background: rgb(223, 240, 232);
     padding: 30px;
-    border-radius: 16px;
+    gap: 20px;
     text-align: center;
+    border-radius: 16px;
 }
 
 .dv7 {
-    background: rgb(253, 239, 201);
     grid-column: span 2;
+    background: rgb(253, 239, 201);
     display: grid;
     gap: 20px;
-    padding: 30px 30px 0;
     border-radius: 16px;
-    text-align: center;
+    padding: 30px 30px 0;
     overflow: hidden;
+    text-align: center;
 }
 
 .dv8 {
-    margin: 0 -30px;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    margin: 0 -30px;
     align-items: center;
     gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
 }
 
 .dv9 {
     display: grid;
-    gap: 10px;
     padding: 20px;
+    gap: 10px;
     background: rgb(255, 255, 255);
-    border-radius: 12px;
     text-align: left;
+    border-radius: 12px;
 }
 
 .dv10 {
-    padding: 8px 10px;
     border: 1px solid rgb(229, 229, 229);
     border-radius: 8px;
+    padding: 8px 10px;
 }
 
 .di1 {
+    color: rgb(255, 255, 255);
     padding: 10px;
     background: rgb(76, 175, 130);
-    color: rgb(255, 255, 255);
-    border-radius: 6px;
     text-align: center;
+    border-radius: 6px;
 }
 
 .di2 {
-    padding: 10px;
     border: 1px solid rgb(229, 229, 229);
-    color: rgb(76, 175, 130);
+    padding: 10px;
     border-radius: 6px;
+    color: rgb(76, 175, 130);
     text-align: center;
 }
 
 .di3 {
-    background: rgb(229, 228, 250);
     display: grid;
+    background: rgb(229, 228, 250);
     gap: 20px;
     padding: 30px;
     border-radius: 16px;
@@ -169,63 +168,63 @@
 }
 
 .di4 {
-    background: rgb(255, 227, 218);
     display: grid;
-    gap: 20px;
-    padding: 30px;
+    background: rgb(255, 227, 218);
     border-radius: 16px;
+    gap: 20px;
     text-align: center;
+    padding: 30px;
 }
 
 .di5 {
-    background: #dff0e8;
-    grid-column: span 2;
     display: grid;
+    background: #dff0e8;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    grid-column: span 2;
     padding: 30px 30px 0 30px;
     border-radius: 16px;
+    gap: 20px;
     text-align: left;
 }
 
 .di6 {
+    gap: 20px;
     background: rgb(253, 239, 201);
     display: grid;
-    gap: 20px;
-    padding: 30px;
     border-radius: 16px;
+    padding: 30px;
     text-align: center;
 }
 
 .di7 {
-    background: rgb(229, 228, 250);
     display: grid;
-    gap: 20px;
+    background: rgb(229, 228, 250);
     padding: 30px 30px 0 30px;
-    border-radius: 16px;
+    gap: 20px;
     text-align: center;
+    border-radius: 16px;
 }
 
 .di8 {
-    background: rgb(223, 240, 232);
     padding: 50px;
+    background: rgb(223, 240, 232);
 }
 
 .di9 {
     margin: 0 170px;
-    display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
+    display: grid;
 }
 
 .di10 {
     display: grid;
-    gap: 15px;
+    gap: 16px;
 }
 
 .d1 {
-    width: 170px;
-    height: 170px;
+    width: 173px;
+    height: 173px;
     border-radius: 50%;
     background: rgb(255, 255, 255);
     display: grid;
@@ -241,12 +240,12 @@
     margin: 0 170px;
     display: grid;
     grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
-    gap: 30px;
+    gap: 33px;
 }
 
 .d4 {
     display: grid;
-    gap: 20px;
+    gap: 18px;
     align-content: start;
 }
 
@@ -254,8 +253,8 @@
     margin: 40px 170px;
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;
-    gap: 30px;
-    padding: 20px;
+    gap: 35px;
+    padding: 25px;
     border-top: 1px solid rgb(229, 229, 229);
     color: rgb(136, 136, 136);
 }
